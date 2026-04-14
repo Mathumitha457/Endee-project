@@ -67,7 +67,7 @@ The dataset contains a small set of frequently asked questions and answers such 
 pip install sentence-transformers numpy
 python rag_app.py
 
-## 📊 Sample Output
+## 📊 Output
 
 **Input:** What is AI?
 **Output:** Artificial Intelligence is the simulation of human intelligence.
